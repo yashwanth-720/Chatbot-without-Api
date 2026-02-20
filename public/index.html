@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support Chatbot</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="chatbot-container">
+        <div class="chat-header">
+            <h1>Customer Support Assistant</h1>
+            <p class="subtitle">How can we help you today?</p>
+            <button id="clearChat" class="clear-btn">Clear Chat</button>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                <div class="message-content">
+                    <p>Hello! Welcome to our Customer Support ChatBot. I'm here to help you with any questions about our products, orders, or services. How can I assist you today?</p>
+                </div>
+                <div class="message-time">Just now</div>
+            </div>
+        </div>
+
+        <div class="chat-input-area">
+            <div id="suggestedActions" class="suggested-actions"></div>
+
+            <div class="input-wrapper">
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Type your message..."
+                    autocomplete="off"
+                >
+                <button id="sendBtn" class="send-btn">Send</button>
+            </div>
+
+            <div class="chat-info">
+                <p id="intentInfo" class="intent-info"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/chatbot-client.js"></script>
+</body>
+</html>
